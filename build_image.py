@@ -234,9 +234,9 @@ def draw_columns(d):
     cols = len(COLUMNS)
     col_w = (W - 2 * margin - (cols - 1) * gutter) // cols
     head_f = font("DejaVuSans-Bold.ttf", 14)
-    body_f = font("DejaVuSans-Bold.ttf", 13)
-    num_f = font("DejaVuSans-Bold.ttf", 13)
-    line_h = 17
+    body_f = font("DejaVuSans-Bold.ttf", 14)
+    num_f = font("DejaVuSans-Bold.ttf", 14)
+    line_h = 18
     slot_h = 88
 
     for i, (name, stories) in enumerate(COLUMNS):
